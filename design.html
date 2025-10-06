@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Design Work</title>
+    <style>
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        table-layout: fixed;
+      }
+      table,
+      td {
+        border: 1px solid rgb(70, 19, 19);
+      }
+      td {
+        padding: 18px;
+        vertical-align: middle;
+      }
+      body {
+        font-family: Helvetica, Arial, sans-serif;
+        background: #d93238;
+        color: #222;
+        margin: 0%;
+      }
+
+      #page {
+        width: 928px;
+        height: 1224px;
+        background: #d93238;
+        margin: 0 auto;
+        padding: 0px;
+      }
+      header#topbar {
+        background: #d93238;
+        box-shadow: 2px 3px 12px #000000;
+        padding: 40px 30px;
+      }
+      .nav {
+        display: flex;
+        gap: 24px;
+        justify-content: space-around;
+        width: 100%;
+        max-width: 920px;
+        margin: 0 auto;
+        padding-top: 12px;
+      }
+      .nav-link {
+        color: #fff;
+        text-decoration: none;
+        padding: 10px 16px;
+        border-radius: 6px;
+        font-size: 40px;
+        font-weight: bolder;
+      }
+      .nav-link.active,
+      .nav-link:hover {
+        background: rgba(0, 0, 0, 0.12);
+        font-size: 40px;
+        font-weight: lighter;
+      }
+      .text-box {
+        margin: 50px 0;
+        text-align: center;
+      }
+      .text-box figure {
+        margin: 0;
+      }
+      .grid {
+        display: grid;
+        gap: 12px;
+        grid-template: auto auto / auto auto;
+        justify-content: center;
+        padding: 10px;
+      }
+      .grid .grid-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        border-radius: 6px;
+      }
+      .grid .grid-item:nth-child(1) {
+        grid-row: span 2;
+      }
+      table img,
+      .text-box img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+        cursor: pointer;
+        border-radius: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="page">
+      <header id="topbar">
+        <nav class="nav">
+          <a href="index.html" class="nav-link">HOME</a>
+          <a href="design.html" class="nav-link active">WORK</a>
+        </nav>
+      </header>
+      <div class="text-box" aria-label="thumbnails">
+        <div class="grid">
+          <figure class="grid-item">
+            <a href="work1.png" target="_blank"
+              ><img src="work1.png" alt="work1"
+            /></a>
+          </figure>
+          <figure class="grid-item">
+            <a href="work3.png" target="_blank"
+              ><img src="work3.png" alt="work3"
+            /></a>
+          </figure>
+          <figure class="grid-item">
+            <a href="work2.jpg" target="_blank"
+              ><img src="work2.jpg" alt="work2"
+            /></a>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

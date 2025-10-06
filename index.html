@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Portfolio</title>
+    <style>
+      body {
+        font-family: Helvetica, Arial, sans-serif;
+        background: #d93238;
+        color: #222;
+        margin: auto;
+      }
+      #page {
+        width: 928px;
+        height: 1224px;
+        background: #d93238;
+        margin: 0 auto;
+        padding: 0px;
+      }
+      .center-video {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0px 0;
+      }
+      .center-video video {
+        border: #000000 solid 3px;
+        margin-top: 10%;
+      }
+      header#topbar {
+        background: #d93238;
+        box-shadow: 2px 3px 12px #000000;
+        padding: 40px 30px;
+      }
+      .nav {
+        display: flex;
+        gap: 24px;
+        justify-content: space-around;
+        width: 100%;
+        max-width: 920px;
+        margin: 0 auto;
+        padding-top: 12px;
+      }
+      .nav-link {
+        color: #fff;
+        text-decoration: none;
+        padding: 10px 16px;
+        border-radius: 6px;
+        font-size: 40px;
+        font-weight: bolder;
+      }
+      .nav-link.active,
+      .nav-link:hover {
+        background: rgba(0, 0, 0, 0.12);
+        font-size: 40px;
+        font-weight: lighter;
+      }
+      p {
+        font-size: 50px;
+        text-align: center;
+        margin-top: 40px;
+        color: #fff;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="page">
+      <header id="topbar">
+        <nav class="nav">
+          <a href="index.html" class="nav-link active">HOME</a>
+          <a href="design.html" class="nav-link">WORK</a>
+        </nav>
+      </header>
+      <h1></h1>
+      <div class="center-video">
+        <video width="600" height="600" controls poster="thumbnail.jpg">
+          <source src="video.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <p>Hello! Welcome to my portfolio!</p>
+    </div>
+  </body>
+</html>
